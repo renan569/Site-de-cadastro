@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="7538677.png" type="exemolo2/evento.png">
+  <title>Evento Online - Inscrição</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #0f00e6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #f7f7f8;
+      transition: none;
+    }
+    ol {
+      margin: 20px auto;
+      max-width: 600px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      
+    }
+    
+
+    form {
+      margin: 30px auto;
+      max-width: 600px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #004aad;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #003580;
+      border: #ec0a0a;
+    }
+
+    table {
+      width: 100%;
+      max-width: 800px;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #004aad;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Título -->
+  <h1>Inscreva-se no Evento Online</h1>
+
+  <!-- Lista ordenada -->
+
+  <ol>
+    <li>Preencha seus dados no formulário</li>
+    <li>Aceite os termos de participação</li>
+    <li>Envie sua inscrição</li>
+  </ol>
+
+  <!-- Formulário -->
+  <form>
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label>
+      <input type="checkbox" name="termos" required>
+      Aceito os termos de participação
+    </label>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- Tabela -->
+  <table>
+    <tr>
+      <th>Nome do Palestrante</th>
+      <th>Tema</th>
+    </tr>
+    <tr>
+      <td>Ana Souza</td>
+      <td>Introdução à Programação Web</td>
+    </tr>
+    <tr>
+      <td>Renan M Teodoro</td>
+      <td>Boas Práticas de HTML e CSS</td>
+    </tr>
+  </table>
+
+</body>
+</html>
